@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Exemplo</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background-color: #eee;
+    }
+
+    .container {
+      width: 80%;
+      margin: auto;
+      padding: 20px 0;
+    }
+
+    /* TOPO */
+    .topo {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .menu a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: black;
+    }
+
+    /* HERO */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 40px;
+      align-items: center;
+    }
+
+    .hero-text {
+      max-width: 45%;
+    }
+
+    .paleta img {
+      width: 250px;
+      height: auto;
+      display: block;
+    }
+
+    /* BLOCO */
+    .bloco {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 60px;
+      align-items: center;
+    }
+
+    .bloco img {
+      width: 120px;
+      height: 80px;
+      object-fit: cover;
+    }
+
+    /* DESCRIÇÃO */
+    .descricao {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .descricao a {
+      color: blue;
+      text-decoration: none;
+    }
+
+    /* CARDS */
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 80px;
+      margin-top: 40px;
+    }
+
+    .card {
+      text-align: center;
+    }
+
+    .card img {
+      width: 50px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- TOPO -->
+  <div class="topo">
+    <h2><u>Título</u></h2>
+    <div class="menu">
+      <a href="#">Opção 1</a>
+      <a href="#">Opção 2</a>
+      <a href="#">Opção 3</a>
+      <a href="#">Opção 4</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-text">
+      <h2>Adicione aqui<br> a mensagem desejada!</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+
+    <div class="paleta">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ImPaAy5uhJ-PSZzxygRyL48EmQm8WIQZBw&s" alt="Paleta de cores">
+    </div>
+  </div>
+
+  <!-- BLOCO COM IMAGENS -->
+  <div class="bloco">
+    <p>Texto referente<br> às img ao lado</p>
+
+    <img src="https://picsum.photos/200/150?random=1" alt="Imagem 1">
+    <img src="https://picsum.photos/200/150?random=2" alt="Imagem 2">
+  </div>
+
+  <!-- DESCRIÇÃO -->
+  <div class="descricao">
+    <a href="#">Descrição</a>
+    <h3>Descrição Detalhada</h3>
+  </div>
+
+  <!-- CARDS -->
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="ícone">
+      <h4>Lorem Ipsum</h4>
+      <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="ícone">
+      <h4>Lorem Ipsum</h4>
+      <p>Lorem ipsum dolor sit amet.</p>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
